@@ -1,11 +1,11 @@
-{
-  "presets"; [
+module.exports = {
+  presets: [
     [
       "@babel/preset-env",
       {
-        "useBuiltIns": "entry",
-        "corejs": "3.22"
-      }
-    ]
-  ]
-}
+        useBuiltIns: "entry",
+        corejs: "3.22",
+      },
+    ],
+  ],
+};

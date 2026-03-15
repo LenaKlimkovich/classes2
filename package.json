@@ -2,7 +2,6 @@
   "name": "classes2",
   "version": "1.0.0",
   "description": "",
-  "type": "module",
   "homepage": "https://github.com/LenaKlimkovich/classes2#readme",
   "bugs": {
     "url": "https://github.com/LenaKlimkovich/classes2/issues"
@@ -19,12 +18,13 @@
     "build": "webpack --mode production",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules npx jest"
+    "test": "jest"
   },
   "devDependencies": {
     "@babel/cli": "^7.28.6",
     "@babel/core": "^7.29.0",
     "@babel/preset-env": "^7.29.0",
+    "babel-jest": "^30.3.0",
     "babel-loader": "^10.1.0",
     "cross-env": "^10.1.0",
     "eslint": "^10.0.2",
